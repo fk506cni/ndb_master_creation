@@ -1,0 +1,23 @@
+# 2026-12 版（v202612）の作成に使った版。Python 3.10 で使う（新しい Python には、この版の numpy・pyarrow が入らないことがある）
+# Package versions used to create the 2026-12 release (v202612). Use with Python 3.10;
+# these versions of numpy and pyarrow may not install on newer Python versions.
+pandas==2.2.2
+numpy==1.26.4
+pyarrow==11.0.0
+openpyxl==3.1.0
+# XlsxWriter が入っていると、pandas の to_excel は XlsxWriter で xlsx を書く
+# If XlsxWriter is installed, pandas writes xlsx files with it.
+XlsxWriter==3.1.9
+joblib==1.2.0
+python-dateutil==2.8.2
+pytz==2022.7
+tzdata==2024.1
+
+# ノートブックの実行 / running the notebooks
+ipykernel==6.29.5
+ipython==8.26.0
+nbconvert==7.16.4
+nbclient==0.10.0
+nbformat==5.10.4
+jupyter_client==8.6.3
+jupyter_core==5.7.2

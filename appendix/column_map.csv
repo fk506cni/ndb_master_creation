@@ -1,0 +1,172 @@
+master,item_no,name_ja,name_en,col_old,col,col_out,note
+iy,1,変更区分,change_category,c0,c1,c1_change_category,
+iy,3,医薬品コード,code,c2,c3,c3_code,
+iy,5,漢字名称,name,c4,c5,c5_name,医薬品名・規格名
+iy,10,単位 漢字名称,unit_name,c9,c10,c10_unit_name,
+iy,11,金額種別,amount_type,c10,c11,c11_amount_type,新又は現金額の種別
+iy,14,麻薬・毒薬・覚醒剤原料・向精神薬,narcotic_category,c13,c14,c14_narcotic_category,
+iy,15,神経破壊剤,neurolytic,c14,c15,c15_neurolytic,
+iy,16,生物学的製剤,biological,c15,c16,c16_biological,
+iy,17,後発品,generic,c16,c17,c17_generic,
+iy,32,薬価基準収載医薬品コード,nhi_price_code,c31,c32,c32_nhi_price_code,
+si,1,変更区分,change_category,c0,c1,c1_change_category,
+si,3,診療行為コード,code,c2,c3,c3_code,
+si,5,省略漢字名称,abbr_name,c4,c5,c5_abbr_name,
+si,10,単位 漢字名称,unit_name,c9,c10,c10_unit_name,
+si,11,点数識別,point_type,c10,c11,c11_point_type,新又は現点数の種別
+si,14,後期高齢者医療適用区分,late_elderly_category,c13,c14,c14_late_elderly_category,
+si,15,点数欄集計先識別（入院外）,outpatient_tally_code,c14,c15,c15_outpatient_tally_code,
+si,16,包括対象検査,bundled_test,c15,c16,c16_bundled_test,
+si,17,予備,reserved,c16,c17,c17_reserved,
+si,32,上限値,upper_limit,c31,c32,c32_upper_limit,数量データの上限値
+si,90,コード表用番号 章,code_chapter,c89,c90,c90_code_chapter,日ごとの JSON の ctn_1
+si,91,コード表用番号 部,code_part,c90,c91,c91_code_part,日ごとの JSON の ctn_2
+si,92,コード表用番号 区分番号,code_section,c91,c92,c92_code_section,日ごとの JSON の ctn_3
+si,93,コード表用番号 枝番,code_branch,c92,c93,c93_code_branch,日ごとの JSON の ctn_4
+si,94,コード表用番号 項番,code_item,c93,c94,c94_code_item,日ごとの JSON の ctn_5
+si,95,告示・通知関連番号 章,ref_chapter,c94,c95,c95_ref_chapter,
+to,1,変更区分,change_category,c0,c1,c1_change_category,
+to,3,特定器材コード,code,c2,c3,c3_code,
+to,5,漢字名称,name,c4,c5,c5_name,特定器材名・規格名
+to,8,単位 コード,unit_code,c7,c8,c8_unit_code,
+to,9,単位 漢字有効桁数,unit_name_length,c8,c9,c9_unit_name_length,
+to,10,単位 漢字名称,unit_name,c9,c10,c10_unit_name,
+to,11,金額種別,amount_type,c10,c11,c11_amount_type,新又は現金額の種別
+to,12,新又は現金額,amount,c11,c12,c12_amount,
+to,14,年齢加算区分,age_addition_category,c13,c14,c14_age_addition_category,
+to,15,下限年齢,min_age,c14,c15,c15_min_age,
+to,16,上限年齢,max_age,c15,c16,c16_max_age,算定可能な年齢の上限値＋1
+to,17,予備（古い様式では旧金額種別）,old_amount_type,c16,c17,c17_old_amount_type,2026-11 版の様式集では予備
+to,18,予備（古い様式では旧金額）,old_amount,c17,c18,c18_old_amount,2026-11 版の様式集では予備
+to,21,酸素等区分,oxygen_category,c20,c21,c21_oxygen_category,日ごとの JSON のキー
+to,22,特定器材種別,material_type,c21,c22,c22_material_type,日ごとの JSON のキー
+to,23,上限価格,price_cap,c22,c23,c23_price_cap,日ごとの JSON のキー
+to,30,廃止年月日,abolished_date,c29,c30,c30_abolished_date,日ごとの JSON のキー
+to,33,ＤＰＣ適用区分,dpc_category,c32,c33,c33_dpc_category,日ごとの JSON のキー
+to,37,基本漢字名称,basic_name,c36,c37,c37_basic_name,
+ss,1,変更区分,change_category,,c1,c1_change_category,
+ss,3,歯科診療行為コード,code,,c3,c3_code,
+ss,4,告示番号 区分,notice_category,,c4,c4_notice_category,日ごとの JSON のキー
+ss,5,告示番号 区分番号,notice_number,,c5,c5_notice_number,日ごとの JSON のキー
+ss,6,告示番号 枝番,notice_branch,,c6,c6_notice_branch,日ごとの JSON のキー
+ss,7,告示番号 項番,notice_item,,c7,c7_notice_item,日ごとの JSON のキー
+ss,8,加算コード,addition_code,,c8,c8_addition_code,
+ss,9,診療行為名称 基本名称,basic_name,,c9,c9_basic_name,日ごとの JSON のキー
+ss,10,診療行為名称 省略名称,abbr_name,,c10,c10_abbr_name,日ごとの JSON の name
+ss,11,点数等識別,point_type,,c11,c11_point_type,新又は現点数の種別。日ごとの JSON の pointlabel
+ss,15,入外適用区分,inout_category,,c15,c15_inout_category,
+ss,16,後期高齢者医療適用区分,late_elderly_category,,c16,c16_late_elderly_category,
+cz,1,変更区分,change_category,,c1,c1_change_category,
+cz,3,調剤行為コード,code,,c3,c3_code,
+cz,5,調剤行為名称 漢字名称,name,,c5,c5_name,日ごとの JSON の name
+cz,10,新又は現点数点数識別,point_type,,c10,c10_point_type,日ごとの JSON の pointlabel
+cz,11,調剤数量計算フラグ,quantity_calc_flag,,c11,c11_quantity_calc_flag,日ごとの JSON のキー
+cz,13,点数計算 きざみ値計算識別,step_calc_flag,,c13,c13_step_calc_flag,日ごとの JSON のキー
+cz,14,点数計算 下限値,step_lower_limit,,c14,c14_step_lower_limit,
+cz,15,点数計算 上限値,step_upper_limit,,c15,c15_step_upper_limit,
+cz,16,点数計算 きざみ値,step_size,,c16,c16_step_size,
+cz,17,点数計算 きざみ点数,step_points,,c17,c17_step_points,項番 12 と同じく 100 で割って点数にした値
+cz,28,調剤行為種類（１）,act_type_1,,c28,c28_act_type_1,
+cz,29,調剤行為種類（２）,act_type_2,,c29,c29_act_type_2,
+cz,30,後期高齢者適用区分,late_elderly_category,,c30,c30_late_elderly_category,
+cz,63,コード表用番号,code_table_number,,c63,c63_code_table_number,日ごとの JSON のキー
+sy,1,変更区分,change_category,,c1,c1_change_category,
+sy,2,マスター種別,master_type,,c2,c2_master_type,
+sy,3,傷病名コード,code,,c3,c3_code,
+sy,4,移行先コード,successor_code,,c4,c4_successor_code,
+sy,5,傷病名基本名称桁数,basic_name_length,,c5,c5_basic_name_length,
+sy,6,傷病名基本名称,basic_name,,c6,c6_basic_name,
+sy,7,傷病名省略名称桁数,abbr_name_length,,c7,c7_abbr_name_length,
+sy,8,傷病名省略名称,abbr_name,,c8,c8_abbr_name,
+sy,9,傷病名カナ名称桁数,kana_name_length,,c9,c9_kana_name_length,
+sy,10,傷病名カナ名称,kana_name,,c10,c10_kana_name,
+sy,11,病名管理番号,management_no,,c11,c11_management_no,
+sy,12,採択区分,adoption_category,,c12,c12_adoption_category,
+sy,13,病名交換用コード,exchange_code,,c13,c13_exchange_code,
+sy,16,ＩＣＤ－１０－１（２０１３）,icd10_1,,c16,c16_icd10_1,基礎疾患の ICD-10
+sy,17,ＩＣＤ－１０－２（２０１３）,icd10_2,,c17,c17_icd10_2,症状発現の ICD-10
+sy,19,単独使用禁止区分,standalone_prohibited,,c19,c19_standalone_prohibited,
+sy,20,保険請求外区分,non_claimable,,c20,c20_non_claimable,
+sy,21,特定疾患等対象区分,specified_disease_category,,c21,c21_specified_disease_category,
+sy,22,収載年月日,listed_date,,c22,c22_listed_date,
+sy,23,変更年月日,changed_date,,c23,c23_changed_date,
+sy,24,廃止年月日,abolished_date,,c24,c24_abolished_date,
+sy,25,傷病名基本名称（変更情報）,basic_name_changed,,c25,c25_basic_name_changed,
+sy,26,傷病名省略名称（変更情報）,abbr_name_changed,,c26,c26_abbr_name_changed,
+sy,27,傷病名カナ名称（変更情報）,kana_name_changed,,c27,c27_kana_name_changed,
+sy,28,採択区分（変更情報）,adoption_category_changed,,c28,c28_adoption_category_changed,
+sy,29,病名交換用コード（変更情報）,exchange_code_changed,,c29,c29_exchange_code_changed,
+sy,32,歯科傷病名省略名称（変更情報）,dental_abbr_name_changed,,c32,c32_dental_abbr_name_changed,
+sy,33,難病外来対象区分（変更情報）,intractable_outpatient_changed,,c33,c33_intractable_outpatient_changed,
+sy,34,歯科特定疾患対象区分（変更情報）,dental_specified_disease_changed,,c34,c34_dental_specified_disease_changed,
+sy,35,単独使用禁止区分（変更情報）,standalone_prohibited_changed,,c35,c35_standalone_prohibited_changed,
+sy,36,保険請求外区分（変更情報）,non_claimable_changed,,c36,c36_non_claimable_changed,
+sy,37,特定疾患等対象区分（変更情報）,specified_disease_category_changed,,c37,c37_specified_disease_category_changed,
+sy,38,移行先病名管理番号,successor_management_no,,c38,c38_successor_management_no,
+sy,39,歯科傷病名省略名称,dental_abbr_name,,c39,c39_dental_abbr_name,
+sy,42,歯科傷病名省略名称桁数,dental_abbr_name_length,,c42,c42_dental_abbr_name_length,
+sy,43,難病外来対象区分,intractable_outpatient_category,,c43,c43_intractable_outpatient_category,
+sy,44,歯科特定疾患対象区分,dental_specified_disease_category,,c44,c44_dental_specified_disease_category,
+sy,45,ＩＣＤ－１０－１（２０１３）（変更情報）,icd10_1_changed,,c45,c45_icd10_1_changed,
+sy,46,ＩＣＤ－１０－２（２０１３）（変更情報）,icd10_2_changed,,c46,c46_icd10_2_changed,
+syhb,1,変更区分,change_category,,c1,c1_change_category,
+syhb,2,マスター種別,master_type,,c2,c2_master_type,
+syhb,3,傷病名コード,code,,c3,c3_code,
+syhb,4,移行先コード,successor_code,,c4,c4_successor_code,
+syhb,5,傷病名基本名称桁数,basic_name_length,,c5,c5_basic_name_length,
+syhb,6,傷病名基本名称,basic_name,,c6,c6_basic_name,
+syhb,7,傷病名省略名称桁数,abbr_name_length,,c7,c7_abbr_name_length,
+syhb,8,傷病名省略名称,abbr_name,,c8,c8_abbr_name,
+syhb,9,傷病名カナ名称桁数,kana_name_length,,c9,c9_kana_name_length,
+syhb,10,傷病名カナ名称,kana_name,,c10,c10_kana_name,
+syhb,11,病名管理番号,management_no,,c11,c11_management_no,
+syhb,12,採択区分,adoption_category,,c12,c12_adoption_category,
+syhb,13,病名交換用コード,exchange_code,,c13,c13_exchange_code,
+syhb,16,ＩＣＤ－１０－１（２０１３）,icd10_1,,c16,c16_icd10_1,基礎疾患の ICD-10
+syhb,17,ＩＣＤ－１０－２（２０１３）,icd10_2,,c17,c17_icd10_2,症状発現の ICD-10
+syhb,19,単独使用禁止区分,standalone_prohibited,,c19,c19_standalone_prohibited,
+syhb,20,保険請求外区分,non_claimable,,c20,c20_non_claimable,
+syhb,21,特定疾患等対象区分,specified_disease_category,,c21,c21_specified_disease_category,
+syhb,22,収載年月日,listed_date,,c22,c22_listed_date,
+syhb,23,変更年月日,changed_date,,c23,c23_changed_date,
+syhb,24,廃止年月日,abolished_date,,c24,c24_abolished_date,
+syhb,25,傷病名基本名称（変更情報）,basic_name_changed,,c25,c25_basic_name_changed,
+syhb,26,傷病名省略名称（変更情報）,abbr_name_changed,,c26,c26_abbr_name_changed,
+syhb,27,傷病名カナ名称（変更情報）,kana_name_changed,,c27,c27_kana_name_changed,
+syhb,28,採択区分（変更情報）,adoption_category_changed,,c28,c28_adoption_category_changed,
+syhb,29,病名交換用コード（変更情報）,exchange_code_changed,,c29,c29_exchange_code_changed,
+syhb,32,歯科傷病名省略名称（変更情報）,dental_abbr_name_changed,,c32,c32_dental_abbr_name_changed,
+syhb,33,難病外来対象区分（変更情報）,intractable_outpatient_changed,,c33,c33_intractable_outpatient_changed,
+syhb,34,歯科特定疾患対象区分（変更情報）,dental_specified_disease_changed,,c34,c34_dental_specified_disease_changed,
+syhb,35,単独使用禁止区分（変更情報）,standalone_prohibited_changed,,c35,c35_standalone_prohibited_changed,
+syhb,36,保険請求外区分（変更情報）,non_claimable_changed,,c36,c36_non_claimable_changed,
+syhb,37,特定疾患等対象区分（変更情報）,specified_disease_category_changed,,c37,c37_specified_disease_category_changed,
+syhb,38,移行先病名管理番号,successor_management_no,,c38,c38_successor_management_no,
+syhb,39,歯科傷病名省略名称,dental_abbr_name,,c39,c39_dental_abbr_name,
+syhb,42,歯科傷病名省略名称桁数,dental_abbr_name_length,,c42,c42_dental_abbr_name_length,
+syhb,43,難病外来対象区分,intractable_outpatient_category,,c43,c43_intractable_outpatient_category,
+syhb,44,歯科特定疾患対象区分,dental_specified_disease_category,,c44,c44_dental_specified_disease_category,
+syhb,45,ＩＣＤ－１０－１（２０１３）（変更情報）,icd10_1_changed,,c45,c45_icd10_1_changed,
+syhb,46,ＩＣＤ－１０－２（２０１３）（変更情報）,icd10_2_changed,,c46,c46_icd10_2_changed,
+syikou,1,移行区分,transition_category,,c1,c1_transition_category,2: 同義語、3: 類義語、4: その他の参考病名、5: 廃止病名
+syikou,2,旧傷病名コード,old_code,,c2,c2_old_code,
+syikou,3,傷病名,old_name,,c3,c3_old_name,旧傷病名管理ファイルの傷病名基本名称
+syikou,4,変更区分,change_category,,c4,c4_change_category,
+syikou,5,移行先コード,successor_code,,c5,c5_successor_code,
+syikou,6,参考コード,reference_code,,c6,c6_reference_code,
+syikou,7,参考傷病名,reference_name,,c7,c7_reference_name,
+zz,1,変更区分,change_category,,c1,c1_change_category,
+zz,2,マスター種別,master_type,,c2,c2_master_type,
+zz,3,修飾語コード,code,,c3,c3_code,
+zz,6,修飾語名称桁数,name_length,,c6,c6_name_length,
+zz,7,修飾語名称,name,,c7,c7_name,
+zz,9,修飾語カナ名称桁数,kana_name_length,,c9,c9_kana_name_length,
+zz,10,修飾語カナ名称,kana_name,,c10,c10_kana_name,
+zz,12,修飾語名称（変更情報）,name_changed,,c12,c12_name_changed,
+zz,13,修飾語カナ名称（変更情報）,kana_name_changed,,c13,c13_kana_name_changed,
+zz,14,収載年月日,listed_date,,c14,c14_listed_date,
+zz,15,変更年月日,changed_date,,c15,c15_changed_date,
+zz,16,廃止年月日,abolished_date,,c16,c16_abolished_date,
+zz,17,修飾語管理番号,management_no,,c17,c17_management_no,
+zz,18,修飾語交換用コード,exchange_code,,c18,c18_exchange_code,
+zz,19,修飾語区分,modifier_category,,c19,c19_modifier_category,
